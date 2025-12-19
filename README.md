@@ -1,23 +1,66 @@
- 
-Desafio Técnico – InventoryService
+# InventoryService
 
-Tecnologias usadas: C#, ASP.NET Core, Entity Framework Core, InMemory Database, RabbitMQ (para mensageria), Swagger.
-Funcionalidades implementadas:
-CRUD completo de ordens (OrdensController)
-Serviço de estoque (EstoqueService) integrado ao banco
-Consumo de eventos de confirmação de pedidos via OrderConfirmedConsumer
-Enumeração para status de pedido (StatusOrdem)
-Configuração de Swagger para documentação da API
-Pontos fortes:
-Estrutura modular e organizada
-Uso correto de DI (Dependency Injection)
-Conformidade com padrões REST
-Integração com mensageria (RabbitMQ) para atualização de estoque
-Observações:
-Banco em memória usado para testes, facilmente substituível por SQL Server/PostgreSQL
-Código preparado para expansão e escalabilidade
-Pequenas correções de namespaces e referências foram necessárias
-Resumo: Desafio técnico completo e funcional, demonstra compreensão sólida de ASP.NET Core, EF Core e padrões de serviço em aplicações distribuídas.
+## 📦 Descrição
+O **InventoryService** é um serviço back-end desenvolvido em **ASP.NET Core**, com o objetivo de gerenciar ordens e controle de estoque em um contexto de aplicações distribuídas.
 
-Ultima observação importante, sim esse código foi escrito por minha própria pessoa junto com IA as duvidas que tive e alguns problemas na construção e no 
-desenvolvimento do desafio foram "sanadas" com a IA e vocês verão o rastro da IA por todo o código.
+O projeto foi criado como **desafio técnico**, com foco em boas práticas de desenvolvimento, organização de código, padrões REST e integração com mensageria.
+
+---
+
+## 🧠 Objetivo do Projeto
+- Praticar o desenvolvimento de **APIs REST** com ASP.NET Core  
+- Aplicar **Dependency Injection** corretamente  
+- Trabalhar com **Entity Framework Core**  
+- Integrar mensageria usando **RabbitMQ**  
+- Simular um cenário real de atualização de estoque baseada em eventos  
+
+---
+
+## ⚙️ Tecnologias Utilizadas
+- **C#**
+- **ASP.NET Core**
+- **Entity Framework Core**
+- **Banco de Dados InMemory**
+- **RabbitMQ**
+- **Swagger / OpenAPI**
+
+---
+
+## 🧩 Funcionalidades Implementadas
+
+### 📌 Ordens
+- CRUD completo de ordens via `OrdensController`
+- Enumeração para status da ordem (`StatusOrdem`)
+
+### 📌 Estoque
+- Serviço de estoque (`EstoqueService`) integrado ao banco
+- Atualização automática de estoque a partir de eventos de pedidos confirmados
+
+### 📌 Mensageria
+- Consumo de eventos através do `OrderConfirmedConsumer`
+- Integração com RabbitMQ para comunicação assíncrona entre serviços
+
+### 📌 Documentação
+- Swagger configurado para documentação e testes da API
+
+---
+
+## 🏗️ Arquitetura e Boas Práticas
+- Estrutura modular e organizada
+- Uso correto de **Dependency Injection**
+- Conformidade com **padrões REST**
+- Código preparado para expansão e escalabilidade
+- Banco em memória utilizado para facilitar testes e desenvolvimento local
+
+---
+
+## 🚀 Como Executar o Projeto
+
+### Pré-requisitos
+- .NET SDK instalado
+- RabbitMQ em execução (local ou via container)
+
+### Passos
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/InventoryService.git
